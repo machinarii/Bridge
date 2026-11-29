@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/banner.png" width="100%" alt="Bridge: a glass command deck on a slender tower above a sea of clouds at golden hour, drones flying nearby. Orchestrate agents with spatial interface.">
+</p>
+
 # Bridge
 
 ## Multi-agent command center with multi-modal input methods for ultimate productivity.
